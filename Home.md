@@ -5,7 +5,7 @@ Add proximity.jar to the folder
 Add the template folder unzipped to the same folder
 Add your deck list as a text file
 When done it should look like this
-![](https://imgur.com/a/1KiKZrL)
+![](https://i.imgur.com/NpW3OD6.png)
 
 - Run gui-helper
 - Click on proximity location and select the folder you made above.
